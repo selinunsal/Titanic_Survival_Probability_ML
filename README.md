@@ -42,9 +42,9 @@ df.drop(['sibsp', 'parch', 'ticket', 'name'], axis=1, inplace=True, errors='igno
 print("Veri Hazırlığı Tamamlandı. Modelin İnceleyeceği Temel Özellikler:", df.columns.tolist())
 
 print("\n#=====================================================#")
-print("### 5. TEMEL İNSANİ ANALİZ: Kimin Yaşadığı, Neden Yaşadığı?")
+print("### TEMEL İNSANİ ANALİZ: Kimin Yaşadığı, Neden Yaşadığı?")
 
-# 5.1. HAYATTA KALMA ORANI
+# HAYATTA KALMA ORANI
 plt.figure(figsize=(7, 5))
 sns.barplot(
     x='sex', 
@@ -61,7 +61,7 @@ plt.show()
 print("**Öznel Yorum:** Bu grafik, kurtarma anındaki insani kararı gösteriyor. Kadınların kurtulma şansı (öncelikli), erkeklere göre dört kat daha yüksekti. Kader değil, kurtarma protokolü belirleyici oldu.")
 
 
-# 5.2. HAYATTA KALMA ORANI
+# HAYATTA KALMA ORANI
 plt.figure(figsize=(8, 5))
 sns.barplot(
     x='pclass', 
